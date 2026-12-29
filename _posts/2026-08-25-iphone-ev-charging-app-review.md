@@ -48,7 +48,7 @@ Privacy deserves more attention in any iPhone EV charging app review too. Many d
 
 WattsNear takes the more useful side of this problem. Instead of steering drivers toward one network, it aggregates major charging networks into one iPhone experience and centers the two decisions that matter most when you need a charger now: how close it is and what it is likely to cost.
 
-That sounds obvious, but it is not how most charging apps are built. By using live U.S. Department of Energy NREL station data and turning inconsistent pricing details into more usable cost estimates, it gives drivers a practical way to compare stations without bouncing across multiple network apps. No account, no tracking, and no subscription pitch also makes a difference. It keeps the interaction focused on charging, not data collection.
+That sounds obvious, but it is not how most charging apps are built. By using live U.S. Department of Energy NREL station data and turning inconsistent pricing details into more usable cost estimates, it gives drivers a practical way to compare stations without bouncing across multiple network apps. You don’t need an account or a subscription to use the core charging features. It keeps the interaction focused on charging, not data collection.
 
 That approach is especially strong for people who charge across networks regularly. Commuters can quickly compare nearby options when rates vary. Road trippers can make more rational stops instead of defaulting to the first familiar brand. Newer EV owners get a simpler interface for connector and speed filtering without needing to learn the quirks of every network app first.
 
@@ -60,7 +60,7 @@ If you are comparing apps, put less emphasis on extras and more on execution. Re
 
 CarPlay support also deserves real credit, not a footnote. For drivers using iPhone in the car, [charger discovery](https://wattsnear.com/blog/free-electric-car-charging-where-to-find-it-in-2026/) should not require fumbling with a phone at a red light or in a parking lot. If an app is designed around motion, quick scanning, and low cognitive load, it is doing its job.
 
-A free app model with a simple one-time ad removal option is also easier to trust than the growing pile of subscriptions attached to basic utility software. Drivers already pay enough to charge, insure, and finance their cars. Paying forever just to sort chargers by price is a weak value proposition.
+WattsNear keeps charger discovery and price sorting free. An optional annual subscription removes ads; you don’t need it to compare chargers.
 
 ## Who should use what
 
